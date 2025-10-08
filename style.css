@@ -1,0 +1,409 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.bloxx1{
+    width: 10px;
+    height: 5px;
+    border: solid white;
+}
+
+.admin-btn {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background: blue;   
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+    transition: background 0.3s ease;
+    margin-bottom: 15px;
+    
+}
+
+.admin-btn:hover {
+    background: #050141;   
+}
+.admins:hover {
+    color: #000;             /* darker color on hover */
+    text-decoration: underline; /* optional: underline only when hovering */
+}
+.admin-link {
+    display: flex;
+    justify-content: flex-end; /* push it to the right */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: url("baliti.webp") no-repeat center center fixed; 
+    background-size: cover;  /* makes the image cover full screen */
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+.developer {
+    position: fixed;
+    bottom: 10px;
+    right: 15px;
+    font-size: 14px;
+    color: rgb(33, 4, 138);
+    font-style: italic;
+    opacity: 0.8;
+}
+
+.developer a {
+    color: rgb(131, 6, 6);          /* link color */
+    text-decoration: none;  /* remove underline */
+    font-weight: bold;
+}
+
+.developer a:hover {
+    text-decoration: underline;
+    color: #ffcc00;         /* hover effect */
+}
+@keyframes float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(180deg); }
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.3); /* More transparent */
+    backdrop-filter: blur(15px);          /* stronger blur to separate from background */
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 420px;
+    position: relative;
+    z-index: 1;
+    border: 1px solid rgba(255,255,255,0.1);
+    animation: slideUp 0.8s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.login-form h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #333;
+    font-size: 2rem;
+    font-weight: 600;
+    position: relative;
+}
+
+.login-form h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 3px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 2px;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #555;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 1rem;
+    border: 2px solid #e1e5e9;
+    border-radius: 12px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.8);
+    position: relative;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    transform: translateY(-2px);
+    background: white;
+}
+
+.form-group input:hover {
+    border-color: #b8c5f2;
+}
+
+.btn {
+    display: inline-block;
+    width: 100%;              /* full width like Login button */
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: none;    /* remove underline from <a> */
+}
+
+.btn:hover {
+    background-color: #45a049;
+}
+
+.btn:active {
+    transform: translateY(-1px);
+}
+
+.error {
+    background: #fee;
+    color: #c33;
+    padding: 0.75rem;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+    border: 1px solid #fcc;
+}
+
+.success {
+    background: #efe;
+    color: #363;
+    padding: 0.75rem;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+    border: 1px solid #cfc;
+}
+
+.welcome-section {
+    text-align: center;
+}
+
+.welcome-section h2 {
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.welcome-section p {
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+.logout-btn {
+    background: #dc3545;
+    color: white;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.logout-btn:hover {
+    background: #c82333;
+}
+
+.demo-info {
+    background: #e7f3ff;
+    border: 1px solid #b3d9ff;
+    padding: 1rem;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+    color: #0066cc;
+}
+
+/* Dashboard specific styles */
+.dashboard-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.dashboard-card {
+    width: 100%;
+    max-width: 400px;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+/* Navigation links container */
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+/* Style for each navigation link */
+.nav-links li {
+    margin-left: 20px;
+}
+
+/* Style for navigation link */
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+/* Hover effect */
+.nav-links a:hover {
+    color: #f39c12; /* Change color on hover */
+}
+
+nav {
+    position: fixed;  /* Fixed position at the top-right */
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;  /* Push logo to the left and links to the right */
+    align-items: center;
+    background-color: #333; /* Dark background for contrast */
+    padding: 10px 20px;
+    z-index: 1000; /* Ensure navbar stays on top of other content */
+}
+
+/* Navigation links container */
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+/* Style for each navigation link */
+.nav-links li {
+    margin-left: 20px;
+}
+
+/* Style for navigation link */
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+/* Hover effect */
+.nav-links a:hover {
+    color: #f39c12; /* Change color on hover */
+}
+.logo a {
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+    padding-right: 20px;  /* Space between logo and links */
+}
+
+.image-slider {
+    position: relative;
+    width: 500px; /* Width of the visible image */
+    height: 500px; /* Height of the visible image */
+    margin: 0 auto; /* Center the slider */
+    overflow: hidden; /* Hide overflowed images */
+}
+
+.scroll-container {
+    display: flex; /* Layout images horizontally */
+    transition: transform 0.5s ease; /* Smooth transition for sliding images */
+}
+
+.scroll-container img {
+    width: 500px;  /* Make each image 500px wide */
+    height: 500px; /* Make each image 500px tall */
+    object-fit: cover; /* Ensure images cover the container without distortion */
+    border-radius: 10px; /* Rounded corners */
+}
+
+
+.tour-form {
+    position: fixed;
+    bottom: 15px; /* Adjust distance from the bottom */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%; /* or any desired width */
+    background-color: white;
+    color: black;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.tour-form h2 {
+    margin-bottom: 40px; /* Space between heading and form */
+}
+
+.tour-option {
+    margin-bottom: 10px;
+}
+
+.tour-option input {
+    margin-right: 10px;
+}
+
+/* Adjust position of the "Book Now" button */
+.book-now-btn {
+    margin-top: 20px; /* Adds space between the last tour option and the button */
+    padding: 10px 20px;
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.book-now-btn:hover {
+    background-color: darkgreen;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .image-slider {
+        width: 100%;
+        height: auto;
+    }
+
+    .scroll-container img {
+        width: 100%; /* Full width on small screens */
+        height: auto; /* Adjust height */
+    }
+
+    button {
+        font-size: 18px;
+        padding: 8px;
+    }
+}
+.dashboard-form{
+    width: 1000;
+    height: 1000;
+    border: solid black;
+    border-color: white;
+}
